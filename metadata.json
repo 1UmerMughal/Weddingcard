@@ -1,0 +1,6 @@
+{
+  "name": "Barat Invitation — Manahil & Syed Moheet",
+  "description": "You are cordially invited to the Barat Ceremony of Manahil Javed Khan and Syed Moheet Ali on Tuesday, 12th January 2027 at Marhaba Palace Banquet Coast Guard, Karachi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
